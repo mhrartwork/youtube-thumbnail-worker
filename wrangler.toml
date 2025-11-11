@@ -1,9 +1,12 @@
 name = "youtube-thumbnail-worker"
-main = "src/entry.py"
 compatibility_date = "2025-11-11"
 compatibility_flags = ["python_workers"]
 
-[vars]
-# BOT_TOKEN رو بعداً از داشبورد ست کن
+[build]
+command = ""  # خالی برای no build
 
-[[env.production.vars]]
+[build.output]
+dir = "."  # root رو به عنوان output بذار
+
+[pages_build_output_dir]
+dir = "."
