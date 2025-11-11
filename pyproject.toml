@@ -1,0 +1,4 @@
+[tool.uv]
+dev-dependencies = [
+    "workers-py>=0.0.1",
+]
